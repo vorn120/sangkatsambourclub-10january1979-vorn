@@ -1,0 +1,351 @@
+
+<!DOCTYPE html>
+<html lang="km">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>ក្លឹបសង្កាត់សំបួរ ខេត្តសៀមរាប</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Battambang&family=Moul&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+<script src="script.js"></script>
+</head>
+
+<body>
+
+<!-- Welcome Screen -->
+<div id="welcome" class="welcome-screen">
+    <div class="welcome-card">
+        <img src="06205904-01e7-4af8-907f-a45a56af5a5a_removalai_preview.png" alt="Logo" class="welcome-logo">
+
+        <h1>សូមស្វាគមន៍</h1>
+        <h2>ក្លឹបសង្កាត់សំបួរ ខេត្តសៀមរាប</h2>
+        <h2>សិស្សវិទ្យាល័យ ១០មករា ១៩៧៩</h2>
+
+        <p>គម្រោងដៃស្អាត បិទទ្វារជំងឺ</p>
+
+        <button onclick="enterSite()">ចូលទៅកាន់គេហទំព័រ</button>
+    </div>
+</div>
+
+<!-- Main Content -->
+<div id="main-content" style="display:none;">
+
+    <header>
+        <img src="06205904-01e7-4af8-907f-a45a56af5a5a_removalai_preview.png" alt="Logo">
+
+        <div class="club-name">
+            ក្លឹបសង្កាត់សំបួរ ខេត្តសៀមរាប
+        </div>
+
+        <nav>
+            <button onclick="showContent('intro')">សេចក្ដីផ្ដើម</button>
+            <button onclick="showContent('location')">ទីតាំង</button>
+            <button onclick="showContent('goal')">អ្នកទទួលខុសត្រូវ</button>
+            <button onclick="showContent('budget')">បញ្ជីថវិកា</button>
+            <button onclick="showContent('activity')">សកម្មភាព</button>
+            <button onclick="showContent('donate')">បរិច្ចាក</button>
+            <button onclick="showContent('contact')">ទំនាក់ទំនង</button>
+        </nav>
+    </header>
+
+    <!-- INTRO -->
+    <section id="intro" class="active">
+       <h1>១. សេចក្តីផ្តើម</h1>
+    <p>
+      ព្រះរាជាណាចក្រកម្ពុជា ក្រោមការដឹកនាំដ៏ឈ្លាសវៃរបស់ សម្តេចមហាបវរធិបតី ហ៊ុន ម៉ាណែត នាយករដ្ឋមន្ត្រី នៃ
+      ព្រះរាជាណាចក្រកម្ពុជានិងជាប្រធានកិត្តិយសនៃសហភាពសហព័ន្ធយុវជនកម្ពុជាបានយកចិត្តទុកដាក់យ៉ាងខ្ពស់ចំពោះការអភិវឌ្ឍ
+      ធនធានមនុស្សនិងអភិវឌ្ឍយុវជនជាកត្តាយ៉ាងសំខាន់បំផុតសម្រាប់ទ្រទ្រង់សង្គមជាតិទាំងមូលនិងអភិវឌ្ឍប្រទេស។
+      នានីតិកាលទី៧ នៃរាជរដ្ឋាភិបាលបានសម្រេចដាក់ចេញនូវយុទ្ធសាស្ត្របញ្ជកោណនិងបច្ចេកវិទ្យាដើម្បីសំដៅដល់ការកសាងមូលដ្ឋានគ្រឹះឆ្ពោះទៅ
+      សម្រេចបាននូវចក្ខុវិស័យកម្ពុជា។ 
+    </p>
+
+    <h2>២. គោលបំណង</h2>
+    <ul>
+      <li>ជួយការពារសុខភាពសិស្សានុសិស្សពីជំងឺឆ្លងផ្សេងៗ</li>
+      <li>បណ្ដុះគំនិតកុមារឲ្យចេះស្រឡាញ់ខ្លួនឯង បង្កើនអនាម័យនិងទម្លាប់ល្អក្នុងការរស់នៅប្រចាំថ្ងៃ</li>
+      <li>កាត់បន្ថយការអវត្តមានពីការសិក្សាដោយសារជំងឺ</li>
+      <li>ជួយឲ្យសិស្សានុសិស្សដែលរស់នៅតំបន់ខ្វះខាត ទទួលបានសេវាអនាម័យស្មើៗគ្នា</li>
+      <li>លើកកម្ពស់ការយល់ដឹងពីសារៈប្រយោជន៍នៃការលាងសម្អាតដៃ</li>
+      <li>រួមចំណែកដល់ការអភិវឌ្ឍសុខុមាលភាពរបស់សិស្សានុសិស្សក្នុងរយៈពេលវែង</li>
+    </ul>
+
+    <h2>៣. លទ្ធផលរំពឹងទុក</h2>
+    <ul>
+      <li>សិស្សានុសិស្ស និងលោកគ្រូអ្នកគ្រូមានកន្លែងលាងដៃស្អាតនិងមានសេវាកម្មអនាម័យប្រើប្រាស់គ្រប់ៗគ្នា។</li>
+      <li>ធ្វើការកាត់បន្ថយការឆ្លងរាលដាលនៃជំងឺផ្សេងៗដូចជា រាគរូស ផ្តាសាយ និងជំងឺឆ្លងតាមដៃ។</li>
+      <li>អាចបង្កើនទម្លាប់ល្អក្នុងការលាងដៃមុនពេលបរិភោគអាហារ និងក្រោយពេលចាប់កាន់វត្ថុដែលកខ្វក់។</li>
+      <li>លើកកម្ពស់ការយល់ដឹងអំពីអនាម័យនិងសុខភាពក្នុងសាលារៀន។</li>
+      <li>បង្កើតបរិស្ថានសិក្សាដែលស្អាតនិងបរិយាកាសល្អដែលមិនប៉ះពាល់ដល់ការរៀនសូត្ររបស់សិស្ស។</li>
+      <li>អាចជាគំរូល្អសម្រាប់សហគមន៍ក្នុងការយកចិត្តទុកដាក់លើអនាម័យនិងសុខភាពសាធារណៈ។</li>
+    </ul>
+    </section>
+
+  <!-- LOCATION -->
+<section id="location">
+
+    <h1 class="title">📍 ទីតាំង</h1>
+
+    <!-- IMAGE -->
+    <img src="photo_2026-06-03_13-12-01.jpg" alt="ទីតាំងគម្រោង" class="location-img">
+
+    <p class="location-text">
+        ទីតាំងគម្រោងស្ថិតនៅក្នុងសាលារៀនគោលដៅ
+        ក្នុងសង្កាត់សំបួរ ខេត្តសៀមរាប។
+    </p>
+
+    <a class="map-btn"
+       href="https://maps.google.com?q=Lobaek%20Primary%20School,%20Thmor%20Pouk%20High%20School&ftid=0x311013ad06306903:0x2d8615417a749397&entry=gps&shh=CAE"
+       target="_blank">
+        🗺️ មើលទីតាំងនៅលើ Google Maps
+    </a>
+
+</section>
+    <!-- RESPONSIBLE -->
+   <section id="goal">
+
+  <div class="page">
+
+    <h1 class="section-title red">អ្នកទទួលខុសត្រូវ</h1>
+
+    <h2 class="sub-title">គោលដៅទី១៖</h2>
+
+    <h3 class="sub-sub-title">+ សកម្មភាព១.១</h3>
+    <p>
+      ការអនុវត្តនៅថ្ងៃ <span class="blue">ថ្ងៃទី២៣ខែមិថុនាឆ្នាំ២០២៦</span>
+      អញ្ជើញសមាជិកបើកការប្រជុំប្រឹក្សាយោបល់គ្នាដើម្បីកែសម្រួលនិងសម្រេចរៀបចំផែនការឲ្យកាន់តែជាក់លាក់មុននឹងអនុវត្តគម្រោង។
+      <span class="person">ទទួលខុសត្រូវដោយ លោក លឹម សុខេង</span>
+    </p>
+
+    <h3 class="sub-sub-title">+ សកម្មភាព១.២</h3>
+    <p>
+      ការអនុវត្តនៅថ្ងៃ <span class="blue">ថ្ងៃទី២៧ខែមិថុនាឆ្នាំ២០២៦</span>
+      ធ្វើការចុះទៅសិក្សាពីសាលាផ្ទាល់ប្រមូលទិន្នន័យពាក់ព័ន្ធដែលនឹងគម្រោងដូចជាកន្លែងសម្រាប់សាងសង់ជាដើម ហើយក៏ស្នើសុំពិភាក្សាជាមួយនាយកសាលាពីការអនុវត្តគម្រោង និង បន្តទៅសាលាស្រុកដើម្បីស្នើសុំទៅកាន់អភិបាលស្រុកឲ្យអនុញ្ញាតអនុវត្តគម្រោង។
+      <span class="person">ទទួលខុសត្រូវដោយ លោក សាត ទិថាវ័ន្ត</span>
+    </p>
+
+    <h3 class="sub-sub-title">+ សកម្មភាព១.៣</h3>
+    <p>
+      ការអនុវត្តនៅថ្ងៃ <span class="blue">ថ្ងៃទី៣០ខែមិថុនាឆ្នាំពី២០២៦ </span>
+      ស្នើសុំទៅកាន់គណៈគ្រប់គ្រង សាលាវិទ្យាល័យ១០មករា១៩៧៩ ដើម្បីធ្វើការរៃអង្គាសថវិកាពីសិស្សានុសិស្សនិងលោកគ្រូអ្នកគ្រូក្នុងសាលា ទំនាក់ទំនងរកសប្បុរសជនជួយបង្កើនថវិកា និងដើរប្រមូលថវិកាបន្ថែមតាមទីសាធារណៈ
+      <span class="person">ទទួលខុសត្រូវដោយ លោក សុខ សាវណ្ណ</span>
+    </p>
+    
+    <h2 class="sub-title">គោលដៅទី២៖</h2>
+
+    <h3 class="sub-sub-title">+ សកម្មភាព២.១</h3>
+    <p>
+      ការអនុវត្តនៅថ្ងៃ <span class="blue">ថ្ងៃទី៤ ខែកក្កដា ឆ្នាំ២០២៦</span>
+      ពេលប្រមូលថវិកាបានគ្រប់ចំនួននាំសមាជិកក្រុមចុះទៅទិញសម្ភារៈដើម្បីសាងសង់កន្លែងលាងដៃ
+      <span class="person">ទទួលខុសត្រូវដោយ កញ្ញា ពៅ វីថាណាបុស្បា</span>
+    </p>
+
+    <h3 class="sub-sub-title">+ សកម្មភាព២.២</h3>
+    <p>
+      ការអនុវត្តនៅថ្ងៃ <span class="blue">ថ្ងៃទី៥ ខែកក្កដា ឆ្នាំ២០២៦</span>
+     ស្វែងរកនិងទាក់ទងជាងសម្រាប់សាងសង់កន្លែងលាងដៃនិយាយពិភាក្សាគ្នារួចចាប់ផ្តើមដំណើរការគម្រោង (ត្រួតពិនិត្យរៀងរាល់១សប្តាហ៍ម្តង) 
+      <span class="person">ទទួលខុសត្រូវដោយ កញ្ញា អែម សូរលីហ្សា</span>
+    </p>
+
+    <h2 class="sub-title">គោលដៅទី៣៖</h2>
+
+    <h3 class="sub-sub-title">+ សកម្មភាព៣.១</h3>
+    <p>
+      ការអនុវត្តនៅថ្ងៃ <span class="blue">ថ្ងៃទី២៥ ខែកក្កដា ឆ្នាំ២០២៦</span>
+   ​    ក្រោយពេលដែលកន្លែងលាងដៃសាងសង់រួចរាល់ពួកយើងនឹងធ្វើសិក្ខាសាលាណែនាំសិស្សពីការលាងសម្អាតដៃឲ្យបានត្រឹមត្រូវនិងប្រើប្រាស់ទឹកដោយសន្សំសំចៃ។
+      <span class="person">ទទួលខុសត្រូវដោយ លោក លឹម សុខេង</span>
+    </p>
+
+  </div>
+
+</section>
+
+    <!-- BUDGET -->
+    <section id="budget">
+  <h1 class="title">បញ្ជីថវិកា</h1>
+  <table class="budget-table">
+    <thead>
+      <tr>
+        <th>ល.រ</th>
+        <th>មុខចំណាយ</th>
+        <th>បរិមាណ</th>
+        <th>ឯកតា</th>
+        <th>តម្លៃរាយ</th>
+        <th>តម្លៃសរុប</th>
+        <th>កំណត់សម្គាល់</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr><td>1</td><td>ដែក ១០ លី</td><td>២ដើម</td><td>ដើម</td><td>២០,០០០ រៀល</td><td>៤០០០០ រៀល</td><td></td></tr>
+      <tr><td>2</td><td>លួសចំណង</td><td>១ គ.ក</td><td>គ.ក</td><td>៨,០០០ រៀល</td><td>៨០០០ រៀល</td><td></td></tr>
+      <tr><td>3</td><td>ថ្ម ១x២</td><td>១ម៣</td><td>ម៣</td><td>៦៨០០០​ រៀល</td><td>៦៨០០០រៀល</td><td></td></tr>
+      <tr><td>4</td><td>ខ្សាច់</td><td>២ ម៣</td><td>ម៣</td><td>២៤០០០ រៀល</td><td>៩៦០០០រៀល</td><td></td></tr>
+      <tr><td>5</td><td>ឥដ្ឋ</td><td>២៥០ដុំ</td><td>ដុំ</td><td>២៥០រៀល</td><td>៦២៥០០រៀល</td><td></td></tr>
+      <tr><td>6</td><td>ការ៉ូ២តឹក</td><td>២ម២</td><td>ម២</td><td>២៤០០០រៀល</td><td>៤៨០០០រៀល</td><td></td></tr>
+      <tr><td>7</td><td>ស៊ីម៉ង់ត៍</td><td>៦បេរ</td><td>បេរ</td><td>២០០០០រៀល</td><td>១២០០០០ រៀល</td><td></td></tr>
+      <tr><td>8</td><td>ទីប ២១</td><td>១ដើម</td><td>ដើម</td><td>១២០០០០រៀល</td><td>១២០០០០រៀល</td><td></td></tr>
+      <tr><td>9</td><td>តេ​ ២១</td><td>២គ្រាប់</td><td>គ្រាប់</td><td>៤០០០រៀល</td><td>៨០០០</td><td></td></tr>
+      <tr><td>10</td><td>កែង ២១</td><td>៥គ្រាប់</td><td>គ្រាប់</td><td>៣០០០រៀល</td><td>១៥០០០រៀល</td><td></td></tr>
+      <tr><td>11</td><td>ស៊ីហ្វុង ៦០</td><td>១គ្រាប់</td><td>គ្រាប់</td><td>៤០០០រៀល</td><td>៤០០០រៀល</td><td></td></tr>
+      <tr><td>12</td><td>កាវលាបទីប</td><td>១កំប៉ុង</td><td>កំប៉ុង</td><td>៦០០០រៀល</td><td>៦០០០រៀល</td><td></td></tr>
+      <tr><td>13</td><td>វ៉ាន ២១</td><td>៣ គ្រាប់</td><td>គ្រាប់</td><td>៨០០០រៀល</td><td>២៤០០០រៀល</td><td></td></tr>
+      <tr><td>14</td><td>ស៊ីម៉ង់ត៍សរបៀករ៉ងការ៉ូ</td><td>១គ.ក</td><td>គ.ក</td><td>២០០០រៀល</td><td>២០០០រៀល</td><td></td></tr>
+      <tr><td>15</td><td>ជាង</td><td>១នាក់</td><td>នាក់</td><td>៥០០០០០រៀល</td><td>៥០០០០០រៀល</td><td></td></tr>
+      <tr><td>16</td><td>សាំង</td><td>២០លីត្រ</td><td>លីត្រ</td><td>៥៥០០រៀល</td><td>១១០០០០រៀល</td><td></td></tr>
+      <tr><td>17</td><td>អាហារ</td><td>១១នាក់</td><td>នាក់</td><td>១៨០០០រៀល</td><td>២០០០០០រៀល</td><td></td></tr>
+      <tr><td>18</td><td>សាប៊ូ</td><td>២៤ដុំ</td><td>ដុំ</td><td>១០០០រៀល</td><td>២៤០០០រៀល</td><td></td></tr>
+      <tr><td colspan="6"><strong>សរុប</strong></td><td>១,៤៥៥,៥០០ រៀល</td></tr>
+    </tbody>
+  </table>
+</section>
+
+    <!-- ACTIVITY -->
+    <section id="activity">
+        <h1 class="title">សកម្មភាព</h1>
+
+        <div class="gallery">
+            <img src="photo_2026-06-01_23-09-14.jpg" alt="">
+            <img src="photo_2026-05-31_10-46-46.jpg" alt="">
+            <img src="photo_2026-06-01_08-29-40.jpg" alt="">
+             <img src="photo_2026-06-01_23-09-21.jpg" alt="">
+              <img src="photo_2026-06-01_23-09-14.jpg" alt="">
+               <img src="photo_2026-06-01_23-09-25.jpg" alt="">
+                <img src="photo_2026-06-01_23-09-30.jpg" alt="">
+                 <img src="photo_2026-06-01_23-09-34.jpg" alt="">
+                  <img src="photo_2026-06-01_23-09-39.jpg" alt="">
+                   <img src="photo_2026-06-01_23-09-42.jpg" alt="">
+        </div>
+    </section>
+
+    <section id="contact">
+
+    <h1 class="title">ទំនាក់ទំនង</h1>
+
+    <div class="contact-box">
+
+        <h2>ព័ត៌មានទំនាក់ទំនង</h2>
+
+        <p>📞 លេខទូរស័ព្ទ៖ +855 12 355 975</p>
+
+        <p>
+            💬 Telegram :
+            <a href="https://t.me/sattikthavorn" target="_blank">
+                ចុចទីនេះ
+            </a>
+        </p>
+
+        <p>
+            👍 Facebook Page :
+            <a href="https://www.facebook.com/share/1DnECx3xq3/?mibextid=wwXIfr" target="_blank">
+                ចុចទីនេះ
+            </a>
+        </p>
+
+        <p>
+            🌐 Website :
+            <a href="https://yourwebsite.com" target="_blank">
+                yourwebsite.com
+            </a>
+        </p>
+
+        <p>📍 ទីតាំង៖ វិទ្យាល័យ​ មករា ១៩៧៩</p>
+
+        <hr>
+
+        <h2>អ្នកបង្កើតគេហទំព័រ</h2>
+
+        <p>👨‍💻 ឈ្មោះ៖ SAT TIKTHAVORN</p>
+
+        <p>📧 Email៖ sattikthavorn02@gmail.com</p>
+
+        <p>📱 ទំនាក់ទំនង៖ +855 12 355 975</p>
+
+    </div>
+
+</section>
+    <!-- DONATE -->
+    <section id="donate">
+
+    <h1 class="title">បរិច្ចាគគាំទ្រគម្រោង</h1>
+
+    <div class="donate-container">
+
+        <h2>❤️ រួមចំណែកជាមួយយើង</h2>
+
+        <p>
+            គម្រោង «ដៃស្អាត បិទទ្វារជំងឺ»
+            ត្រូវការការចូលរួមពីសប្បុរសជន
+            ដើម្បីជួយសាងសង់ និងថែទាំកន្លែងលាងដៃ
+            សម្រាប់សិស្សានុសិស្ស។
+        </p>
+
+        <p>
+            រាល់ការបរិច្ចាគរបស់លោកអ្នក
+            នឹងត្រូវប្រើប្រាស់ដោយតម្លាភាព
+            ដើម្បីជាប្រយោជន៍ដល់សិស្សានុសិស្ស
+            និងសហគមន៍។
+        </p>
+
+        <h3>ស្កេន QR Code ដើម្បីបរិច្ចាគ</h3>
+
+        <img src="qr code scan.JPG" alt="Donate QR" class="donate-qr">
+
+        <div class="bank-info">
+            <p><strong>ឈ្មោះគណនី:</strong> TIKTHAVORN SAT</p>
+            <p><strong>ធនាគារ:</strong> ABA Bank</p>
+            <p><strong>លេខទូរស័ព្ទ:</strong> +855 12 355 975</p>
+        </div>
+
+        <div class="thank-card">
+            <h2>🙏 សូមអរគុណ</h2>
+
+            <p>
+                ក្លឹបសង្កាត់សំបួរ ខេត្តសៀមរាប
+                សូមថ្លែងអំណរគុណយ៉ាងជ្រាលជ្រៅ
+                ចំពោះសប្បុរសជនទាំងអស់
+                ដែលបានចូលរួមគាំទ្រគម្រោងនេះ។
+            </p>
+
+            <p>
+                ការចូលរួមរបស់លោកអ្នក
+                គឺជាកម្លាំងដ៏សំខាន់
+                ក្នុងការកែលម្អអនាម័យ
+                និងសុខភាពសិស្សានុសិស្ស។
+            </p>
+
+            <h3>
+                ❤️ សូមអរគុណសម្រាប់ការគាំទ្រ ❤️
+            </h3>
+        </div>
+
+    </div>
+
+</section>
+</section>
+
+</div>
+
+<script>
+function enterSite() {
+    document.getElementById("welcome").style.display = "none";
+    document.getElementById("main-content").style.display = "block";
+
+    showContent("intro");
+}
+
+function showContent(id) {
+
+    const sections = document.querySelectorAll("section");
+
+    sections.forEach(section => {
+        section.classList.remove("active");
+    });
+
+    document.getElementById(id).classList.add("active");
+}
+</script>
+
+</body>
+</html>
+</body>

@@ -1,0 +1,573 @@
+
+/* Google Fonts */
+body {
+    margin: 0;
+    padding: 0;
+    font-family: 'Battambang', sans-serif;
+    background: linear-gradient(135deg, #dbeafe, #f8fafc);
+    min-height: 100vh;
+    color: #222;
+}
+
+/* Welcome Screen */
+.welcome-screen {
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.welcome-card {
+    width: 90%;
+    max-width: 650px;
+    text-align: center;
+    padding: 40px;
+    border-radius: 20px;
+    background: rgba(255,255,255,0.25);
+    backdrop-filter: blur(15px);
+    box-shadow: 0 8px 30px rgba(0,0,0,0.2);
+}
+
+.welcome-logo {
+    width: 120px;
+    margin-bottom: 15px;
+}
+
+.welcome-card h1,
+.welcome-card h2 {
+    font-family: 'Moul', serif;
+    color: #0d47a1;
+}
+
+.welcome-card p {
+    font-size: 18px;
+}
+
+.welcome-card button {
+    padding: 12px 25px;
+    border: none;
+    border-radius: 10px;
+    background: #1976d2;
+    color: white;
+    cursor: pointer;
+    font-size: 16px;
+    transition: 0.3s;
+}
+
+.welcome-card button:hover {
+    background: #0d47a1;
+    transform: scale(1.05);
+}
+
+/* Header */
+header {
+    background: rgba(255,255,255,0.2);
+    backdrop-filter: blur(12px);
+    padding: 20px;
+    text-align: center;
+    margin: 20px;
+    border-radius: 15px;
+}
+
+header img {
+    height: 70px;
+}
+
+.club-name {
+    font-family: 'Moul', serif;
+    color: #0d47a1;
+    margin-top: 10px;
+    font-size: 22px;
+}
+
+#location{
+    text-align: center;
+}
+
+.location-img{
+    width: 100%;
+    max-width: 800px;
+    height: 350px;
+    object-fit: cover;
+    border-radius: 18px;
+    margin: 20px auto;
+    display: block;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.15);
+    transition: 0.3s;
+}
+
+.location-img:hover{
+    transform: scale(1.02);
+}
+
+.location-text{
+    font-size: 18px;
+    color: #444;
+    margin: 15px 0;
+    line-height: 1.8;
+}
+
+/* Google Maps button */
+.map-btn{
+    display: inline-block;
+    padding: 12px 20px;
+    background: linear-gradient(135deg,#1976d2,#42a5f5);
+    color: white;
+    border-radius: 10px;
+    text-decoration: none;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.map-btn:hover{
+    transform: translateY(-3px);
+    box-shadow: 0 8px 18px rgba(0,0,0,0.2);
+}
+/* Navigation */
+nav {
+    margin-top: 15px;
+}
+
+nav button {
+    font-family: 'Battambang', sans-serif;
+    padding: 10px 18px;
+    margin: 5px;
+    border: none;
+    border-radius: 8px;
+    background: #1976d2;
+    color: white;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+nav button:hover {
+    background: #0d47a1;
+}
+
+/* Default body = Battambang (normal text) */
+body {
+    margin: 0;
+    padding: 0;
+    font-family: 'Battambang', 'Khmer OS Battambang', sans-serif;
+    background: #f5f9ff;
+    color: #222;
+    line-height: 1.8;
+}
+
+/* ALL TITLES = Moul */
+h1, h2, h3,
+.title,
+.section-title,
+.sub-title,
+.sub-sub-title,
+.club-name,
+nav button {
+    font-family: 'Moul', serif;
+}
+
+/* Optional: make big titles stronger */
+h1, .title {
+    color: #0d47a1;
+    font-size: 28px;
+}
+
+/* Sub titles */
+h2 {
+    color: #1565c0;
+}
+
+/* Small subtitles */
+h3 {
+    color: #000;
+}
+
+/* Paragraph text stays Battambang */
+p, li {
+    font-family: 'Battambang', sans-serif;
+}
+
+/* Highlight text */
+.blue {
+    color: #1976d2;
+    font-weight: bold;
+}
+
+.person {
+    color: #2e7d32;
+    font-weight: bold;
+    text-align: right;
+    display: block;
+}
+
+/* Section layout */
+section {
+    display: none;
+    margin: 20px;
+    padding: 25px;
+    background: rgba(255,255,255,0.4);
+    backdrop-filter: blur(12px);
+    border-radius: 15px;
+}
+
+section.active {
+    display: block;
+}
+
+nav button.active-btn{
+    background: #0d47a1;
+    color: white;
+    transform: scale(1.05);
+    box-shadow: 0 4px 12px rgba(0,0,0,0.2);
+}
+
+/* Buttons */
+nav button {
+    padding: 10px 15px;
+    margin: 5px;
+    border: none;
+    background: #1976d2;
+    color: white;
+    border-radius: 8px;
+    cursor: pointer;
+}
+
+nav button:hover {
+    background: #0d47a1;
+}
+/* IMPORTANT */
+section {
+    display: none;
+    max-width: 1000px;
+    margin: 20px auto;
+    padding: 25px;
+    background: rgba(255,255,255,0.3);
+    backdrop-filter: blur(12px);
+    border-radius: 15px;
+    box-shadow: 0 6px 20px rgba(0,0,0,0.15);
+}
+
+section.active {
+    display: block;
+    animation: fadeIn 0.4s ease;
+}
+
+.title {
+    font-family: 'Moul', serif;
+    color: #0d47a1;
+    text-align: center;
+}
+
+/* Page */
+.page {
+    width: 100%;
+}
+
+/* Responsible Section */
+.section-title {
+    color: #c62828;
+    text-align: center;
+    font-family: 'Moul', serif;
+}
+
+.person {
+    color: green;
+    font-weight: bold;
+}
+
+/* BUDGET SECTION */
+#budget{
+    overflow-x: auto;
+}
+
+/* TABLE DESIGN */
+.budget-table{
+    width: 100%;
+    min-width: 900px;
+    border-collapse: collapse;
+    background: white;
+    border-radius: 15px;
+    overflow: hidden;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.12);
+}
+
+/* HEADER */
+.budget-table thead{
+    background: linear-gradient(135deg,#1976d2,#42a5f5);
+    color: white;
+}
+
+.budget-table th{
+    padding: 14px;
+    font-size: 16px;
+    text-align: center;
+    white-space: nowrap;
+}
+
+/* ROWS */
+.budget-table td{
+    padding: 12px;
+    text-align: center;
+    font-size: 15px;
+    border-bottom: 1px solid #eee;
+}
+
+/* STRIPED ROWS */
+.budget-table tbody tr:nth-child(even){
+    background: #f5f9ff;
+}
+
+/* HOVER EFFECT */
+.budget-table tbody tr:hover{
+    background: #e3f2fd;
+    transform: scale(1.01);
+    transition: 0.2s;
+}
+
+/* TOTAL ROW */
+.budget-table tr:last-child{
+    background: #e8f5e9;
+    font-weight: bold;
+    color: #1b5e20;
+}
+
+/* MOBILE FIX */
+@media (max-width: 768px){
+    .budget-table th,
+    .budget-table td{
+        font-size: 13px;
+        padding: 10px;
+    }
+}
+/* Gallery */
+.gallery {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 15px;
+}
+
+.gallery img {
+    width: 250px;
+    border-radius: 12px;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.2);
+}
+
+/* Links */
+a {
+    color: #1565c0;
+    text-decoration: none;
+}
+
+a:hover {
+    text-decoration: underline;
+}
+
+/* Animation */
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+        transform: translateY(15px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* CONTACT SECTION */
+.contact-box{
+    max-width: 850px;
+    margin: 0 auto;
+    background: #ffffff;
+    padding: 35px;
+    border-radius: 20px;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.12);
+}
+
+.contact-box h2{
+    color: #1976d2;
+    text-align: center;
+    margin-bottom: 20px;
+}
+
+.contact-box p{
+    font-size: 17px;
+    line-height: 1.8;
+    color: #444;
+}
+
+.contact-box a{
+    color: #1976d2;
+    font-weight: bold;
+    text-decoration: none;
+}
+
+.contact-box a:hover{
+    color: #0d47a1;
+    text-decoration: underline;
+}
+
+/* Contact Info Cards */
+.contact-info{
+    display: grid;
+    grid-template-columns: repeat(auto-fit,minmax(250px,1fr));
+    gap: 15px;
+    margin-top: 25px;
+}
+
+.contact-item{
+    background: #f5f9ff;
+    padding: 20px;
+    border-radius: 15px;
+    border-left: 5px solid #1976d2;
+    transition: 0.3s;
+}
+
+.contact-item:hover{
+    transform: translateY(-5px);
+    box-shadow: 0 8px 20px rgba(0,0,0,0.1);
+}
+
+.contact-item strong{
+    display: block;
+    margin-bottom: 8px;
+    color: #0d47a1;
+}
+
+.contact-box hr{
+    margin: 30px 0;
+    border: none;
+    height: 2px;
+    background: linear-gradient(to right,#1976d2,#42a5f5);
+}
+
+#contact{
+    background: linear-gradient(
+        135deg,
+        rgba(255,255,255,0.9),
+        rgba(227,242,253,0.9)
+    );
+}
+/* DONATE SECTION */
+.donate-container{
+    max-width: 850px;
+    margin: 0 auto;
+    text-align: center;
+}
+
+.donate-container h2{
+    color: #1976d2;
+    margin-bottom: 15px;
+}
+
+.donate-container p{
+    font-size: 18px;
+    line-height: 1.9;
+    color: #444;
+}
+
+/* QR CODE */
+.donate-qr{
+    width: 280px;
+    max-width: 90%;
+    margin: 25px 0;
+    padding: 12px;
+    background: white;
+    border-radius: 20px;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.15);
+    transition: 0.3s;
+}
+
+.donate-qr:hover{
+    transform: scale(1.03);
+}
+
+/* BANK INFO CARD */
+.bank-info{
+    background: linear-gradient(135deg,#1976d2,#42a5f5);
+    color: white;
+    padding: 25px;
+    border-radius: 18px;
+    margin: 25px auto;
+    max-width: 600px;
+    box-shadow: 0 8px 20px rgba(0,0,0,0.15);
+}
+
+.bank-info p{
+    color: white;
+    margin: 10px 0;
+    font-size: 17px;
+}
+
+/* THANK YOU CARD */
+.thank-card{
+    background: #ffffff;
+    border-radius: 20px;
+    padding: 30px;
+    margin-top: 30px;
+    box-shadow: 0 8px 25px rgba(0,0,0,0.12);
+    border-top: 5px solid #0022ff;
+}
+
+.thank-card h2{
+    color: #2e7d32;
+}
+
+.thank-card p{
+    color: #555;
+}
+
+/* DONATE SECTION BACKGROUND */
+#donate{
+    background: linear-gradient(
+        135deg,
+        rgba(255,255,255,0.85),
+        rgba(227,242,253,0.9)
+    );
+}
+
+/* HEART TITLE */
+#donate h1{
+    text-align: center;
+    color: #d32f2f;
+    margin-bottom: 25px;
+}
+
+/* MOBILE */
+@media(max-width:768px){
+
+    .bank-info{
+        padding:20px;
+    }
+
+    .donate-container p{
+        font-size:16px;
+    }
+
+    .donate-qr{
+        width:220px;
+    }
+}
+
+/* Mobile */
+@media (max-width: 768px) {
+
+    .club-name {
+        font-size: 18px;
+    }
+
+    nav button {
+        width: 100%;
+        margin: 4px 0;
+    }
+
+    .gallery img {
+        width: 100%;
+    }
+
+    section {
+        margin: 10px;
+        padding: 15px;
+    }
+}
+
